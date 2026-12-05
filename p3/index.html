@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios Tailwind</title>
+
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Ejercicio 1 -->
+
+    <nav class="flex items-center justify-between px-6 py-4 bg-white shadow-sm">
+
+        <h1 class="text-xl font-bold text-gray-800">
+            Ejercicio 1
+        </h1>
+
+        <div class="flex gap-6">
+            <a href="#inicio" class="text-gray-600 hover:text-gray-900">
+                Inicio
+            </a>
+
+            <a href="#acerca" class="text-gray-600 hover:text-gray-900">
+                Acerca de
+            </a>
+        </div>
+
+    </nav>
+
+
+    <!-- Ejercicio 2 -->
+
+    <section id="inicio" class="py-12">
+
+        <h2 class="text-2xl font-bold text-gray-800 text-center mb-6">
+            Ejercicio 2 - Perfil
+        </h2>
+
+        <div class="bg-white p-8 rounded-2xl shadow-lg max-w-sm mx-auto text-center">
+
+            <img src="https://i.pinimg.com/736x/9d/6b/9d/9d6b9db2dcb0526a09b89fb35d075c72.jpg" class="w-24 h-24 rounded-full mx-auto object-cover">
+
+            <h3 class="text-2xl font-bold text-gray-800 mt-4">
+                Johan Alexis Lopez Quiroz
+            </h3>
+
+            <p class="text-gray-500 mt-2">
+                Estudiante de Adso
+            </p>
+
+            <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg mt-6">
+                Ver perfil
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Ejercicio 3 -->
+
+    <section class="py-12 px-8">
+
+        <h2 class="text-2xl font-bold text-gray-800 text-center mb-6">
+            Ejercicio 3 - Lista de tareas
+        </h2>
+
+        <div class="max-w-md mx-auto">
+
+            <ul class="space-y-3">
+
+                <li class="bg-white p-4 border border-gray-200 rounded-lg text-gray-400 line-through">
+                    Realizar Ejercicios de la guia
+                </li>
+
+                <li class="bg-white p-4 border border-gray-200 rounded-lg">
+                    Estudiar Tailwind
+                </li>
+
+                <li class="bg-white p-4 border border-gray-200 rounded-lg">
+                    Entregar la guia
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- Ejercicio 4 -->
+
+    <section class="py-12 px-8">
+
+        <h2 class="text-2xl font-bold text-gray-800 text-center mb-6">
+            Ejercicio 4 - Galería responsive
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="bg-gray-500 p-8 rounded-lg text-white text-center">
+            Tarjeta 1
+        </div>
+
+        <div class="bg-orange-100 p-8 rounded-lg text-black text-center">
+            Tarjeta 2
+        </div>
+
+        <div class="bg-green-900 p-8 rounded-lg text-white text-center">
+            Tarjeta 3
+        </div>
+
+        <div class="bg-amber-600 p-8 rounded-lg text-white text-center">
+            Tarjeta 4
+        </div>
+
+        <div class="bg-lime-200 p-8 rounded-lg text-black text-center">
+            Tarjeta 5
+        </div>
+
+        <div class="bg-mauve-500 p-8 rounded-lg text-white text-center">
+            Tarjeta 6
+        </div>
+
+    </div>
+
+    </section>
+
+
+    <!-- Ejercicio 5 -->
+
+    <section class="py-12 px-4">
+
+        <h2 class="text-2xl font-bold text-gray-800 text-center mb-6">
+            Ejercicio 5 - Formulario de registro
+        </h2>
+
+        <form class="max-w-md mx-auto bg-white p-6 rounded-2xl shadow-md space-y-4">
+
+            <div>
+
+                <label class="block text-sm font-medium text-gray-700 mb-1">
+                    Nombre
+                </label>
+
+                <input type="text" placeholder="Ingrese su nombre"
+                    class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-2 focus:outline-blue-600">
+
+            </div>
+
+            <div>
+
+                <label class="block text-sm font-medium text-gray-700 mb-1">
+                    Correo
+                </label>
+
+                <input type="email" placeholder="Ingrese su correo"
+                    class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-2 focus:outline-blue-600">
+
+            </div>
+
+            <div>
+
+                <label class="block text-sm font-medium text-gray-700 mb-1">
+                    Contraseña
+                </label>
+
+                <input type="password" placeholder="Ingrese su contraseña"
+                    class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-2 focus:outline-blue-600">
+
+            </div>
+
+            <button type="submit"
+                class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded-lg">
+                Registrarse
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Ejercicio 6-->
+
+    <section id="acerca" class="py-12 px-8">
+
+        <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">
+            Ejercicio 6 - Nuestros planes
+        </h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+
+            <div class="bg-white p-6 rounded-xl shadow-md">
+
+                <h3 class="text-xl font-bold text-gray-800">
+                    Básico
+                </h3>
+
+                <p class="text-gray-500 mt-2">
+                    Ideal para comenzar
+                </p>
+
+                <p class="text-3xl font-bold text-gray-800 mt-4">
+                    $20.000
+                </p>
+
+                <button class="bg-green-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg mt-6">
+                    Elegir plan
+                </button>
+
+            </div>
+
+            <div class="bg-white p-6 rounded-xl border-2 border-blue-600 shadow-lg">
+
+                <h3 class="text-xl font-bold text-blue-600">
+                    Pro
+                </h3>
+
+                <p class="text-gray-500 mt-2">
+                    Para usuarios avanzados
+                </p>
+
+                <p class="text-3xl font-bold text-gray-800 mt-4">
+                    $50.000
+                </p>
+
+                <button class="bg-green-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg mt-6">
+                    Elegir plan
+                </button>
+
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-md">
+
+                <h3 class="text-xl font-bold text-gray-800">
+                    Empresas
+                </h3>
+
+                <p class="text-gray-500 mt-2">
+                    Para grandes equipos
+                </p>
+
+                <p class="text-3xl font-bold text-gray-800 mt-4">
+                    $100.000
+                </p>
+
+                <button class="bg-green-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg mt-6">
+                    Elegir plan
+        </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+</body>
+</html>
