@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulario de contacto de Johan Alexis Lopez Quiroz, desarrollador Full Stack en formación.">
+  <title>Contacto | Johan Alexis Lopez</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top portfolio-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark">&lt;JL /&gt;</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+              aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li class="nav-item"><span class="nav-link nav-disabled" aria-disabled="true">Habilidades</span></li>
+          <li class="nav-item"><a class="nav-link contact-nav-link active" aria-current="page" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="contact-page">
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-kicker">HABLEMOS</span>
+          <h1> Ponte en <span class="gradient-text">contacto</span></h1>
+          <p>¿Tienes una idea, proyecto o pregunta? Déjame un mensaje.</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <div class="contact-panel h-100">
+              <h2 class="contact-panel-title">Envíame un mensaje</h2>
+              <p class="contact-muted">Completa los campos para validar tu mensaje.</p>
+
+              <form id="contactForm" novalidate>
+                <div class="mb-3">
+                  <label for="nombre" class="form-label">Nombre completo</label>
+                  <input type="text" class="form-control contact-input" id="nombre" name="nombre"
+                         placeholder="Escribe tu nombre" minlength="3" maxlength="80" required>
+                  <div class="invalid-feedback">Ingresa tu nombre (mínimo 3 caracteres).</div>
+                </div>
+                <div class="mb-3">
+                  <label for="correo" class="form-label">Correo electrónico</label>
+                  <input type="email" class="form-control contact-input" id="correo" name="correo"
+                         placeholder="nombre@correo.com" required>
+                  <div class="invalid-feedback">Ingresa un correo electrónico válido.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="asunto" class="form-label">Asunto</label>
+                  <input type="text" class="form-control contact-input" id="asunto" name="asunto"
+                         placeholder="¿De qué quieres hablar?" minlength="3" maxlength="100" required>
+                  <div class="invalid-feedback">Escribe un asunto (mínimo 3 caracteres).</div>
+                </div>
+                <div class="mb-4">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea class="form-control contact-input" id="mensaje" name="mensaje" rows="5"
+                            placeholder="Escribe tu mensaje..." minlength="10" maxlength="1000" required></textarea>
+                  <div class="invalid-feedback">El mensaje debe tener al menos 10 caracteres.</div>
+                </div>
+                <button type="submit" class="btn btn-primary-custom w-100">
+                  Validar formulario <i class="bi bi-check2-circle ms-2"></i>
+                </button>
+                <div id="formFeedback" class="form-feedback mt-3" role="status" aria-live="polite"></div>
+                <p class="form-note mt-3 mb-0">Este formulario es demostrativo: valida los campos, pero no envía ni almacena mensajes.</p>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="contact-panel h-100">
+              <h2 class="contact-panel-title">¿Dónde estoy?</h2>
+              <p class="contact-muted"><i class="bi bi-geo-alt-fill me-2"></i>Medellín, Colombia</p>
+              <div class="contact-map-wrap">
+                <iframe
+                  title="Mapa de Medellín, Colombia"
+                  src="https://www.google.com/maps?q=Medell%C3%ADn%2C%20Colombia&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen>
+                </iframe>
+              </div>
+              <div class="contact-details mt-4">
+                <div class="contact-detail-item">
+                  <i class="bi bi-envelope"></i>
+                  <div><span>Correo electrónico</span><a href="mailto:jlopezq7@gmail.com">jlopezq7@gmail.com</a></div>
+                </div>
+                <div class="contact-detail-item">
+                  <i class="bi bi-code-slash"></i>
+                  <div><span>Perfil</span><strong>Desarrollador Full Stack en formación</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="portfolio-footer">
+    <div class="container text-center">
+      <p class="mb-0">© 2026 Johan Alexis Lopez Quiroz. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const contactForm = document.getElementById("contactForm");
+    const formFeedback = document.getElementById("formFeedback");
+
+    contactForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+
+      contactForm.classList.add("was-validated");
+
+      if (!contactForm.checkValidity()) {
+        formFeedback.textContent = "Revisa los campos señalados e intenta nuevamente.";
+        formFeedback.className = "form-feedback form-feedback-error mt-3";
+        return;
+      }
+
+      formFeedback.textContent = "¡Formulario validado correctamente! Esta demostración no envía el mensaje.";
+      formFeedback.className = "form-feedback form-feedback-success mt-3";
+    });
+  </script>
+</body>
+</html>
